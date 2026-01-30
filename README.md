@@ -15,9 +15,9 @@ This project demonstrates how to create and manage an **unlimited depth category
 
 ## 🚀 Setup Instructions
 1. Clone the repo
-2. Import `database/categories.sql`
-3. Update DB credentials in `config/database.php`
-4. Run `public/index.php`
+2. Import `sql/category.sql`
+3. Update DB credentials in `db.php`
+4. Run `category.php`
 
 ## 🧠 Concepts Used
 - Recursion
